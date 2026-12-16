@@ -1,6 +1,6 @@
 [package]
 name = "ys-jump-lists-parser"
-version = "1.0.0"
+version = "1.0.1"
 authors = ["Florian Amette", "Zach Mathis (@yamatosecurity)"]
 # Yamato Security's jump list parser, from Sootmark/shell's jump list and compound file code:
 # not published.
@@ -28,7 +28,7 @@ codepages = ["shell/codepages"]
 [dependencies]
 # Links, shell items and property stores: Yamato Security's ys-lnk-parser, the latest on its main
 # branch (Cargo.lock records the commit used).
-shell = { package = "ys-lnk-parser", git = "https://github.com/Yamato-Security/ys-lnk-parser", version = "1.0", default-features = false }
+shell = { package = "ys-lnk-parser", git = "https://github.com/Yamato-Security/ys-lnk-parser", tag = "v1.0.0", version = "1.0", default-features = false }
 
 [dev-dependencies]
 proptest = "1.12.0"

@@ -502,7 +502,7 @@ dependencies = [
 
 [[package]]
 name = "ys-jump-lists-parser"
-version = "1.0.0"
+version = "1.0.1"
 dependencies = [
  "proptest",
  "serde_json",
@@ -512,7 +512,7 @@ dependencies = [
 [[package]]
 name = "ys-lnk-parser"
 version = "1.0.0"
-source = "git+https://github.com/Yamato-Security/ys-lnk-parser#480a1677d6bd5a532cef050f286268de6aa98b2e"
+source = "git+https://github.com/Yamato-Security/ys-lnk-parser?tag=v1.0.0#359e7518f796ff8f49a9fb730848ee6d92740706"
 dependencies = [
  "codepage",
  "encoding_rs",

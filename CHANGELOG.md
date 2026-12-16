@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.1 - 2026-12-16
+
+### Changed
+- Depend on the v1.0.0 release of ys-lnk-parser (`tag = "v1.0.0"`) instead of its main branch, so
+  a project can pin both crates to releases and build ys-lnk-parser once. (@YamatoSecurity)
+
 ## 1.0.0 - 2026-12-16
 
 ### Changed
